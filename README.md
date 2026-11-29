@@ -9,7 +9,7 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Flutter-3.35-02569B?style=flat-square&logo=flutter&logoColor=white" alt="Flutter 3.35" />
+  <img src="https://img.shields.io/badge/Flutter-3.47-02569B?style=flat-square&logo=flutter&logoColor=white" alt="Flutter 3.47" />
   <img src="https://img.shields.io/badge/Dart-3.9-0175C2?style=flat-square&logo=dart&logoColor=white" alt="Dart 3.9" />
   <img src="https://img.shields.io/badge/Material-3-7C4DFF?style=flat-square&logo=materialdesign&logoColor=white" alt="Material 3" />
   <img src="https://img.shields.io/badge/Android-3DDC84?style=flat-square&logo=android&logoColor=white" alt="Android" />
@@ -280,7 +280,7 @@ docs/                                # README artwork, screenshots, demo GIF
 
 ## 🚀 Getting Started
 
-**Prerequisites:** the [Flutter SDK](https://docs.flutter.dev/get-started/install), version 3.35.4 (Dart 3.9.2). This is the version the project and its release workflow are built with.
+**Prerequisites:** the [Flutter SDK](https://docs.flutter.dev/get-started/install), version 3.47.5 (Dart 3.13.4). This is the version the project and its release workflow are built with.
 
 ```bash
 # 1. Clone the repository

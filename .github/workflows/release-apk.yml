@@ -35,10 +35,10 @@ jobs:
       - name: Set up Flutter
         uses: subosito/flutter-action@v2
         with:
-          # Pinned to the Flutter release this project was created with. Newer
+          # Pinned to the Flutter release this project is built with. Newer
           # releases need a newer Gradle / Android Gradle Plugin than the one
           # in android/, so bump this together with those files.
-          flutter-version: "3.35.4"
+          flutter-version: "3.47.5"
           channel: stable
           cache: true
 

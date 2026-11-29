@@ -175,9 +175,7 @@ class WalletController extends ChangeNotifier {
     ]);
     await prefs.setString(
       cardControlsKey,
-      jsonEncode({
-        for (final card in _cards) card.id: card.controls.toJson(),
-      }),
+      jsonEncode({for (final card in _cards) card.id: card.controls.toJson()}),
     );
     await prefs.setStringList(savedThemesKey, [
       for (final theme in _savedThemes) theme.name,
